@@ -1,0 +1,8 @@
+Release status:
+- This is an expanded Flutter/Firebase development source, not a verified production release.
+- The APK has NOT been compiled or tested.
+- Firebase Storage must be enabled and Storage rules configured before file upload.
+- Review Firestore rules for the exact app features before production.
+- Complete Pashto/Dari translated UI and RTL testing remain required.
+- The current starter may still need Android Gradle/Flutter compatibility fixes discovered by CI.
+- Do not distribute as a final production app until GitHub Actions succeeds and device testing passes.

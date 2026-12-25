@@ -1,0 +1,5 @@
+Do not use permissive production rules. The previous starter rules need review before release.
+In particular, community conversation membership must be validated on create, and message writes
+must validate senderUid == request.auth.uid. Restrict user profile writes to safe self-service
+fields only; never let a student change role or approval status. Admin role must be granted
+manually by a trusted project owner in Firebase Console.

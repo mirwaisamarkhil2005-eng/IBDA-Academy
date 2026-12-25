@@ -1,0 +1,8 @@
+د موبایل له لارې APK جوړول:
+1) ZIP په موبایل کې Extract کړئ.
+2) د GitHub Repository ته لاړ شئ؛ د ZIP فایل پر ځای د Extract شوي فولډر دننه ټول فایلونه upload کړئ.
+3) په Root کې باید pubspec.yaml، lib/، android/ او .github/ موجود وي.
+4) GitHub → Actions ته لاړ شئ.
+5) Build IBDA Academy APK workflow انتخاب او Run workflow وکړئ.
+6) که Build بریالی شي، د run په پاڼه کې Artifacts څخه ibda-academy-release-apk ډاونلوډ کړئ.
+7) که Flutter analyze/build ناکام شي، د خطا سکرین‌شاټ راولېږئ.

@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "750848795137",
+    "project_id": "ibda-academy-71915",
+    "storage_bucket": "ibda-academy-71915.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:750848795137:android:f92808da60fd8640f95600",
+        "android_client_info": {
+          "package_name": "com.ibda.academy"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "750848795137-t3evqebel6n13n25sdfpdqe2vskqhli0.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCA4M0NRtZtus4SMZiHv0i5STLE6UcQFgs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "750848795137-t3evqebel6n13n25sdfpdqe2vskqhli0.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
